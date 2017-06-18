@@ -30,7 +30,10 @@ classpath 'com.android.tools.build:gradle:1.2.3' (project/build.gradle
 distributionUrl=https://services.gradle.org/distributions/gradle-2.2-all.zip (android/gradle/**.properity)
 ```
 
-5. react-native-swipe-cards Error NPM have not update 
+5. react-native-swipe-cards Error when mouse out of emulator
+```
+the bug was fixed in PR #61 but have not updated in NPM
+```
 
 
 ## Tips
