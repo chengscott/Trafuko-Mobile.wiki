@@ -30,6 +30,9 @@ classpath 'com.android.tools.build:gradle:1.2.3' (project/build.gradle
 distributionUrl=https://services.gradle.org/distributions/gradle-2.2-all.zip (android/gradle/**.properity)
 ```
 
+5. react-native-swipe-cards Error NPM have not update 
+
+
 ## Tips
 1. Show key of```debug.keystore``` for Windows
 ```
