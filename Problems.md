@@ -13,15 +13,12 @@ react-native link react-native-fbsdk
 npm start -- -reset-cache
 ```
 
-3. May Try
-```react-native link```
-
-4. ```java.io.IOException: Could not delete path```
+3. ```java.io.IOException: Could not delete path```
 	1. ```cd andriod && ./gradlew clean```
 	2. Uninstall app in AVD
 	3. Close any possible file handler
 
-5. Some Android 5.0+ device error
+4. Some Android 5.0+ device error
 - default settings
 ```
 classpath 'com.android.tools.build:gradle:2.2.3' (project/build.gradle
@@ -33,11 +30,23 @@ classpath 'com.android.tools.build:gradle:1.2.3' (project/build.gradle
 distributionUrl=https://services.gradle.org/distributions/gradle-2.2-all.zip (android/gradle/**.properity)
 ```
 
-## Keys
+## Tips
 1. Show key of```debug.keystore``` for Windows
-```keytool -exportcert -alias androiddebugkey -keystore %HOMEPATH%\.android\debug.keystore | openssl sha1 -binary | openssl base64```
-2. clean cache
-```yarn cache clean```
+```
+keytool -exportcert -alias androiddebugkey -keystore %HOMEPATH%\.android\debug.keystore | openssl sha1 -binary | openssl base64
+```
 
-3. Physical device
-```adb reverse tcp:8081 tcp:8081```
+2. clean cache
+```
+yarn cache clean
+```
+
+3. May Try
+```
+react-native link
+```
+
+4. Physical device
+```
+adb reverse tcp:8081 tcp:8081
+```
