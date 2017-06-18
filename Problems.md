@@ -1,5 +1,3 @@
-# Problems
-
 ## Bugs
 
 1. FBSDK: ```error: can't find node_module/react-native-fbsdk```
