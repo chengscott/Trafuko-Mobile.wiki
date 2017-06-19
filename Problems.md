@@ -49,6 +49,7 @@ yarn cache clean
 3. May Try
 ```
 react-native link
+gradlew clean
 ```
 
 4. Physical device
