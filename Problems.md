@@ -1,6 +1,6 @@
 ## Bugs
 
-1. FBSDK: ```error: can't find node_module/react-native-fbsdk```
+1. [fbsdk](https://github.com/facebook/react-native-fbsdk): ```error: can't find node_module/react-native-fbsdk```
 
 - The turtorial is wrong, ```react-native install react-native-fbsdk``` is not valid in command line.
 ```
@@ -30,10 +30,9 @@ classpath 'com.android.tools.build:gradle:1.2.3' (project/build.gradle
 distributionUrl=https://services.gradle.org/distributions/gradle-2.2-all.zip (android/gradle/**.properity)
 ```
 
-5. react-native-swipe-cards Error when mouse out of emulator
-```
-the bug was fixed in PR #61 but have not updated in NPM
-```
+5. [tinder-swipe-cards](https://github.com/meteor-factory/react-native-tinder-swipe-cards) [Issue #90](https://github.com/meteor-factory/react-native-tinder-swipe-cards/issues/90): ```Error while updating property 'transform' of a view managed by: RCTView```
+
+- Already fixed in a merged [PR #61](https://github.com/meteor-factory/react-native-tinder-swipe-cards/pull/61), but not yet deploy to npm.
 
 
 ## Tips
